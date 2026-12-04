@@ -1,0 +1,22 @@
+class demo implements Runnable
+{
+    public void run()
+    {
+        System.out.println("Thread is running...");
+    }
+}
+
+
+class ThreadDemo3
+{
+    public static void main(String[] A)
+    {
+        System.out.println("Inside Main Thread");
+
+        demo dobj1 = new demo();
+        demo dobj2 = new demo();
+
+        dobj1.start();        //error
+        dobj2.start();        //error
+    }
+}
